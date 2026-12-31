@@ -1,0 +1,37 @@
+# Blender backups, caches and local renders
+*.blend[0-9]*
+*.blend@
+*.blend~
+*.blend.lock
+renders/
+cache/
+blendcache_*/
+*.exr
+*.tmp
+*.log
+__pycache__/
+
+# Audio, distribution archives and local edits
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.ogg
+*.aac
+*.zip
+*.7z
+*.rar
+*.mp4
+*.mov
+!/film/gate-07-cel.mp4
+!/film/gate-07-cinematic.mp4
+!/hud/*.mov
+
+# Local configuration
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

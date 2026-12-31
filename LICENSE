@@ -1,0 +1,69 @@
+Aerial · Gate 07 — Personal Study License 1.0
+
+Copyright © 2026–2027 Aerial · Gate 07 contributors, to the extent of their rights.
+All rights reserved except as expressly granted below.
+
+1. Covered material
+
+This license applies only to original contributions that the respective
+contributors have the right to license in this release, including the Blender
+scenes, animation, materials, compositing, HUD artwork, renders, edits and
+documentation. The release is an unofficial fan project. No rights in the
+underlying franchise, characters, mobile suit designs, trademarks, music,
+recordings or other third-party material are granted. Each owner retains
+their rights. Separate permission may be needed from those owners.
+
+2. Private study
+
+Each contributor grants an individual a non-exclusive, royalty-free,
+non-transferable, non-sublicensable license to download, view, make local
+copies and backups, examine, modify and render the covered material solely
+for that individual's private, non-commercial study. Keep this license and
+the credit “Aerial · Gate 07 contributors” with project copies, including
+modified copies. No visible watermark is required on private test renders.
+You may share a link to the original project.
+
+3. Rights reserved
+
+Unless a separate written authorization from the relevant rights holders
+covers the use, this license grants no permission to
+
+- redistribute or rehost any covered material, in whole or in part, even
+  unchanged or free of charge, or publish a modified project, render,
+  excerpt, clip or adaptation containing protected material
+- sell, sublicense, monetize or use it in advertising, client work, paid
+  courses, asset packs or other commercial activity
+- mine it for data, add it to a dataset or benchmark, or use it to train,
+  fine-tune, distill, evaluate or improve a machine learning model.
+
+No permission is granted under this license to Anthropic, PBC, its
+successors, parent, subsidiaries or affiliates, or to anyone acting on
+their behalf. This license grants no permission to submit the covered
+material to, or process it with, Claude, Claude Code or other services
+operated by those entities. Rights for text and data mining are expressly
+reserved to the extent permitted by applicable law. Local rendering,
+including ordinary denoising, is allowed under section 2 subject to the
+restrictions above. Attribution alone does not expand the grant.
+
+4. Independent rights and exceptions
+
+This license does not limit applicable legal exceptions, such as fair use
+or quotation where available, or rights separately granted by the relevant
+rights holders, including through applicable hosting terms. For example,
+GitHub's own terms may permit viewing and forking on GitHub. This license
+does not itself authorize distribution outside the service. It does not
+restrict learning or independently applying unprotected ideas or techniques.
+
+5. Conditions and liability
+
+Permissions under this license end upon breach. For any other use, obtain
+written permission from the relevant rights holders first. Where available,
+use the original repository's Issues to request contact without posting
+private details or project files. Silence is not consent.
+
+The material is supplied as is. To the extent allowed by law, contributors
+disclaim warranties, including fitness and non-infringement, and liability
+for loss arising from use of the material.
+
+LICENSE.zh-CN.md is a Chinese translation. If the texts differ, the
+English text controls to the extent permitted by applicable law.
